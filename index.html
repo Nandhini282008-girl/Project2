@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Enhanced Card</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: palegoldenrod;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      width: 300px;
+      padding: 20px;
+      color: brown;
+      text-align: center;
+
+      background-image: 
+        linear-gradient(rgba(255,255,255,0.8), rgba(240,240,240,0.8)),
+        url("https://via.placeholder.com/300x200");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+      border-radius: 20px;
+
+      box-shadow: 
+        0 4px 8px rgba(0,0,0,0.1),
+        0 10px 20px rgba(0,0,0,0.2);
+      
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    /* Subtle hover effect */
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 
+        0 8px 16px rgba(0,0,0,0.2),
+        0 16px 32px rgba(0,0,0,0.3);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .card p {
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2><b>Artificial Intelligence</b></h2>
+    <p>Artificial Intelligence (AI) is a branch of computer science that enables machines to perform tasks that typically require human intelligence. It includes learning from data, recognizing patterns, making decisions, and understanding natural language. AI powers technologies like virtual assistants, self-driving cars, and recommendation systems. Machine learning and deep learning are key methods within AI. It is transforming industries, healthcare, and daily life by automating complex processes. Ethical considerations, such as privacy and bias, are crucial in AI development.</p>
+  </div>
+</body>
+</html>
